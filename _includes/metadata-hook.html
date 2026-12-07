@@ -1,9 +1,12 @@
 <style>
-  html[data-mode="dark"] #avatar img {
+  /* Dark theme active, whether chosen with the toggle or from the system setting */
+  html[data-bs-theme="dark"] #avatar img {
     content: url("{{ '/assets/img/logo-dark.svg' | relative_url }}");
   }
+
+  /* Fallback in case the attribute hasn't been set yet as the page loads */
   @media (prefers-color-scheme: dark) {
-    html:not([data-mode="light"]) #avatar img {
+    html:not([data-bs-theme]) #avatar img {
       content: url("{{ '/assets/img/logo-dark.svg' | relative_url }}");
     }
   }
