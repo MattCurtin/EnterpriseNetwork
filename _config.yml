@@ -3,7 +3,8 @@ timezone: Europe/Dublin
 title: MattCurtin                # site name, top-left
 tagline: Networks, infrastructure & the things that break
 description: Packet Tracer labs, MSP war stories and infrastructure notes
-url: "https://MattCurtin.github.io/EnterpriseNetwork"
+url: "https://mattcurtin.github.io"
+baseurl: "/EnterpriseNetwork"
 github:
   username: MattCurtin
 social:
