@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="1024" height="1024">
+<polyline points="174.5,57 100,14 25.5,57 25.5,143 100,186 174.5,143" fill="none" stroke="#0B1020" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="138" y1="101" x2="178" y2="101" stroke="#0077B6" stroke-width="5" stroke-dasharray="5 7" stroke-linecap="round"/>
+<circle cx="188" cy="101" r="7" fill="#D6246E"/>
+<polyline points="62,132 62,70 100,108 138,70 138,132" fill="none" stroke="#0077B6" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="62" cy="132" r="9" fill="#F2F4F8" stroke="#0077B6" stroke-width="5"/>
+<circle cx="62" cy="70" r="9" fill="#F2F4F8" stroke="#0077B6" stroke-width="5"/>
+<circle cx="138" cy="70" r="9" fill="#F2F4F8" stroke="#0077B6" stroke-width="5"/>
+<circle cx="138" cy="132" r="9" fill="#F2F4F8" stroke="#0077B6" stroke-width="5"/>
+<circle cx="100" cy="108" r="11" fill="#D6246E"/>
+</svg>
