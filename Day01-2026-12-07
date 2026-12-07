@@ -1,0 +1,25 @@
+Welcome to my project to go from a deployment/project engineer to a Network Engineer. 
+
+I've got some networking background with setting up Unifi Networking equipment but I'm not looking to expand my knowledge and optain my CCNA by the end of 2026. 
+
+This project will start of with a Packet Tracer project of a simple enterprise network design and implementation. 
+I will use a signle-site HQ with practices. This will then expand to a multi site Enterprise design. 
+
+Intially I will use a single Edge Router and a single Core Switch. Then on from there, I will implement 2 access switches which will simulate 2 different offices in the HQ. 
+
+Each office will have it's on Subnet and VLAN but then there will be a shared resource such as a Server which will be accessible to both Vlans. This would replicate a AD Server.
+I will be using 10.10.<vlan>.0/24 for the addressing of the networks so that we know exactly which vlan they are on just by looking at the IP Address. 
+
+Vlan Management : 10 - 10.10.10.0/24
+Vlan Engineering : 20 - 10.10.20.0/24 
+VLAN Accounting : 30 - 10.10.30.0/24
+VLAN Servers : 40 - 10.10.40.0/24
+
+The inter-vlan switching will be performed by the Core Switch. 
+
+In a later point I will expand on this office as well. We will implement more offices and then also expand out the core layer of the network so that we are not fully dependent on a single core switch. 
+
+There will also be simulated internet with an ISP Router which will connect to the Edge Router. 
+
+I will aim to have the below implemented by the end of the day. 
+
