@@ -1,2 +1,10 @@
-![Topology](/assets/MC Logo - for light backgrounds.svg){: .light }
-![Topology](/assets/MC Logo - for dark backgrounds.svg){: .dark }
+<style>
+  html[data-mode="dark"] #avatar img {
+    content: url("{{ '/assets/logo-dark.svg' | relative_url }}");
+  }
+  @media (prefers-color-scheme: dark) {
+    html:not([data-mode="light"]) #avatar img {
+      content: url("{{ '/assets/logo-dark.svg' | relative_url }}");
+    }
+  }
+</style>
